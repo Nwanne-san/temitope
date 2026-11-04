@@ -189,7 +189,7 @@ function Hero() {
           whileHover={{ scale: 1.00 }}
         >
           <Image
-            src="/profile-img.png"
+            src="/hero-profile.png"
             alt="Professional headshot"
             width={500}
             height={600}
