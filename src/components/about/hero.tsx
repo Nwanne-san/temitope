@@ -116,7 +116,7 @@ function HeroSection() {
             alt="Professional headshot"
             width={500}
             height={600}
-            className="grayscale-hover rounded-lg h-auto lg:h-full xl:h-auto w-auto transition-all duration-500 hover:scale-105"
+            className="grayscale-hover rounded-lg h-auto lg:h-full xl:h-auto w-full object-cover object-top transition-all duration-500 hover:scale-105"
           />
         </motion.div>
         <motion.div
@@ -129,7 +129,7 @@ function HeroSection() {
             alt="Professional headshot"
             width={500}
             height={200}
-            className="grayscale-hover w-full xl:h-auto absolute -bottom-[30%] xl:-bottom-[0%] left-0 rounded-lg z-10"
+            className="grayscale-hover w-full xl:h-auto absolute -bottom-[30%] xl:-bottom-[0%] left-0 rounded-lg z-0"
           />
         </motion.div>
       </motion.div>
