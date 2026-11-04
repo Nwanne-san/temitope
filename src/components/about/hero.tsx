@@ -112,7 +112,7 @@ function HeroSection() {
           transition={{ duration: 0.8, delay: 0.3 }}
         >
           <Image
-            src="/profile-img.png"
+            src="/hero-profile.png"
             alt="Professional headshot"
             width={500}
             height={600}
