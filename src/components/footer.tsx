@@ -273,18 +273,11 @@ const Footer = () => {
             Copyright © {date} Temitope Ruth-Jacob. All rights reserved.
             Designed By <br className="hidden xl:block" />
             <Link
-              href="https://nwanne-san.vercel.app"
-              className="text-primary hover:text-primary/80"
-            >
-              Nwanne Nnamani.
-            </Link>
-            <span className="text-white/60 px-2">|</span>
-            <Link
-              href="https://eleganceinspired.org"
+              href="https://eleganceinspired.org/technology"
               target="_blank"
               className="text-primary hover:text-primary/80"
             >
-              Elegance Inspired Limited
+              Elegance Inspired Technology
             </Link>
           </p>
           <Link

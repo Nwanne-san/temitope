@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
-import { X, ArrowUpRight, CalendarDays } from "lucide-react";
+import { X, ArrowUpRight } from "lucide-react";
 import { evolve } from "@/data/evolve";
 
 // Show the launch modal at most once per 10 hours per device.
@@ -105,14 +105,9 @@ export default function BookLaunchModal() {
 
             {/* Content column */}
             <div className="sm:col-span-3 p-6 sm:p-8 lg:p-10 overflow-y-auto">
-              <p className="text-[11px] sm:text-xs font-medium tracking-[0.2em] uppercase text-primary font-sans inline-flex items-center gap-2">
-                <CalendarDays className="w-3.5 h-3.5" />
-                <span>{evolve.launchDateLabel}</span>
-              </p>
-
               <h2
                 id="evolve-modal-title"
-                className="mt-3 font-serif text-3xl sm:text-4xl leading-tight text-secondary"
+                className="font-serif text-3xl sm:text-4xl leading-tight text-secondary"
               >
                 {evolve.title}
                 <span className="text-primary">.</span>
