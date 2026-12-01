@@ -23,7 +23,7 @@ function HeroSection() {
             About me
           </span>
         </motion.div>
-        <div className="text-center xl:text-start space-y-7 text-sm">
+        <div className="text-center xl:text-start space-y-7">
           <motion.h3
             className="text-3xl sm:text-4xl text-secondary font-bold font-serif break-words"
             initial={{ opacity: 0, y: 30 }}
@@ -38,7 +38,7 @@ function HeroSection() {
             transition={{ duration: 0.8, delay: 0.6 }}
           >
             <motion.p
-              className="text-secondary-2 font-medium text-center xl:text-start mb-3 font-sans"
+              className="text-secondary-2 font-medium text-center xl:text-start mb-3 font-sans text-base sm:text-lg leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.8 }}
@@ -59,7 +59,7 @@ function HeroSection() {
               Ibadan, and Obafemi Awolowo University through Dream Center Trybe.
             </motion.p>
             <motion.p
-              className="text-secondary-2 font-medium text-center xl:text-start mb-3 font-sans"
+              className="text-secondary-2 font-medium text-center xl:text-start mb-3 font-sans text-base sm:text-lg leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.0 }}
@@ -72,7 +72,7 @@ function HeroSection() {
               early-stage startups to Fortune-class companies.
             </motion.p>
             <motion.p
-              className="text-secondary-2 font-medium text-center xl:text-start mb-3 font-sans"
+              className="text-secondary-2 font-medium text-center xl:text-start mb-6 font-sans text-base sm:text-lg leading-relaxed"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.2 }}
@@ -82,6 +82,20 @@ function HeroSection() {
               promises &mdash; and speaks on personal branding, African brand
               identity, and the shift from execution to influence.
             </motion.p>
+            <motion.div
+              className="flex justify-center xl:justify-start"
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 1.4 }}
+            >
+              <Image
+                src="/signatures/signature-3-editorial.svg"
+                alt="Temitope Ruth Jacob"
+                width={320}
+                height={44}
+                className="h-11 w-auto"
+              />
+            </motion.div>
           </motion.div>
         </div>
       </motion.div>

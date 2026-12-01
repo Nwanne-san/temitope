@@ -1,127 +1,90 @@
-"use client";
-import { motion } from "framer-motion";
+const education = [
+  {
+    school: "Rome Business School",
+    degree: "MSc Marketing and Sales",
+    place: "Rome, Italy",
+  },
+  {
+    school: "Ahmadu Bello University",
+    degree: "BSc Human Anatomy",
+    place: "Zaria, Nigeria",
+  },
+];
 
-function Education() {
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.3,
-        delayChildren: 0.2,
-      },
-    },
-  };
+const certifications = [
+  {
+    school: "London School of Business Administration",
+    degree: "Brand Management",
+    place: "London, UK",
+  },
+  {
+    school: "London School of Business Administration",
+    degree: "Digital Marketing",
+    place: "London, UK",
+  },
+  {
+    school: "Agillant Group",
+    degree: "Agile / Scrum Project Management",
+    place: "North Carolina, USA",
+  },
+];
 
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
-    },
-  };
+type Credential = (typeof education)[number];
 
+function Row({ item }: { item: Credential }) {
   return (
-    <section className="py-12 md:py-24 px-4 sm:px-10 bg-primary relative z-30">
-      <div
-        className="absolute inset-0 bg-contain z-0"
-        style={{
-          backgroundImage: "url(/pattern.png)",
-          opacity: 0.1,
-        }}
-      />
-      <div className="container mx-auto relative z-10">
-        <motion.div
-          className="flex justify-between items-center mb-12"
-          initial={{ opacity: 0, y: -30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-        >
-          <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl capitalize text-white font-semibold break-words">
-            Education and recent Certifications
+    <li className="flex flex-col gap-1 py-6 border-b border-secondary/15 last:border-b-0">
+      <p className="font-serif text-secondary font-semibold text-lg sm:text-xl leading-snug">
+        {item.school}
+      </p>
+      <p className="font-sans text-secondary text-sm sm:text-base">{item.degree}</p>
+      <p className="font-sans text-secondary-2 text-xs uppercase tracking-[0.18em]">
+        {item.place}
+      </p>
+    </li>
+  );
+}
+
+export default function Education() {
+  return (
+    <section className="container mx-auto px-4 lg:px-10 py-20 md:py-24">
+      <div className="grid lg:grid-cols-[1fr_2fr] gap-10 lg:gap-16 items-start">
+        <div className="lg:sticky lg:top-24 self-start">
+          <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-primary font-sans mb-4">
+            Credentials
+          </p>
+          <h2 className="font-serif font-semibold text-secondary text-3xl md:text-4xl lg:text-5xl leading-[1.1] tracking-tight">
+            Education &amp; certifications.
           </h2>
-        </motion.div>
-        <motion.section
-          className="grid sm:grid-cols-2 gap-8 sm:gap-6"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true }}
-        >
-          <motion.div
-            className="flex flex-col gap-6 lg:max-w-lg"
-            variants={itemVariants}
-          >
-            <h4 className="font-semibold text-2xl sm:text-3xl text-white font-serif break-words">
-              Recent Certifications
-            </h4>
-            <motion.hr
-              className="bg-white w-2/3"
-              initial={{ width: 0 }}
-              whileInView={{ width: "66.666667%" }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.5 }}
-            />
-            <motion.div className="flex flex-col" variants={itemVariants}>
-              <p className="mb-2 text-lg sm:text-xl text-white font-semibold font-serif break-words">
-                London School of Business Administration: Brand Management
-              </p>
-              <span className="text-lightGray/80 font-sans">-London, UK</span>
-            </motion.div>
-            <motion.div className="flex flex-col" variants={itemVariants}>
-              <p className="mb-2 text-lg sm:text-xl text-white font-semibold font-serif break-words">
-                London School of Business Administration: Digital Marketing
-              </p>
-              <span className="text-lightGray/80 font-sans">-London, UK</span>
-            </motion.div>
-            <motion.div className="flex flex-col" variants={itemVariants}>
-              <p className="mb-2 text-lg sm:text-xl text-white font-semibold font-serif break-words">
-                Agillant Group: Agile/Scrum Project Management
-              </p>
-              <span className="text-lightGray/80 font-sans">
-                -North Carolina, USA
-              </span>
-            </motion.div>
-          </motion.div>
-          <motion.div
-            className="flex flex-col gap-6 lg:max-w-lg"
-            variants={itemVariants}
-          >
-            <h4 className="font-semibold text-2xl sm:text-3xl text-white font-serif break-words">
+          <p className="mt-6 font-sans text-sm text-secondary-2 leading-relaxed max-w-sm">
+            Formal training across marketing, brand management and project leadership
+            &mdash; from Zaria to Rome to London.
+          </p>
+        </div>
+
+        <div className="grid sm:grid-cols-2 gap-10 lg:gap-14">
+          <div>
+            <h3 className="font-sans text-[11px] uppercase tracking-[0.2em] text-secondary-2 mb-2 pb-4 border-b border-secondary/20">
               Education
-            </h4>
-            <motion.hr
-              className="bg-white w-1/3"
-              initial={{ width: 0 }}
-              whileInView={{ width: "33.333333%" }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.8, delay: 0.7 }}
-            />
-            <motion.div className="flex flex-col" variants={itemVariants}>
-              <p className="mb-2 text-lg sm:text-xl text-white font-semibold font-serif break-words">
-                Rome Business School | MSc. Marketing And Sales
-              </p>
-              <span className="text-lightGray/80 font-sans">-Rome, Italy</span>
-            </motion.div>
-            <motion.div className="flex flex-col" variants={itemVariants}>
-              <span className="text-lightGray/80"></span>
-              <p className="mb-2 text-lg sm:text-xl text-white font-semibold font-serif break-words">
-                Ahmadu Bello University | BSc. Human Anatomy
-              </p>
-              <span className="text-lightGray/80 font-sans">
-                -Zaria, Nigeria
-              </span>
-            </motion.div>
-          </motion.div>
-        </motion.section>
+            </h3>
+            <ol>
+              {education.map((item) => (
+                <Row key={item.school + item.degree} item={item} />
+              ))}
+            </ol>
+          </div>
+          <div>
+            <h3 className="font-sans text-[11px] uppercase tracking-[0.2em] text-secondary-2 mb-2 pb-4 border-b border-secondary/20">
+              Certifications
+            </h3>
+            <ol>
+              {certifications.map((item) => (
+                <Row key={item.school + item.degree} item={item} />
+              ))}
+            </ol>
+          </div>
+        </div>
       </div>
     </section>
   );
 }
-
-export default Education;
