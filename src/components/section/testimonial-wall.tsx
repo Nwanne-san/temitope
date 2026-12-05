@@ -76,8 +76,8 @@ function Row({ direction, speed, items }: { direction: "forward" | "backward"; s
 }
 
 export function TestimonialWall() {
-  const row1 = [quotes[0], quotes[1], quotes[2], quotes[3], quotes[4]];
-  const row2 = [quotes[2], quotes[4], quotes[0], quotes[3], quotes[1]];
+  const row1 = [quotes[0], quotes[1], quotes[2], quotes[3]];
+  const row2 = [quotes[2], quotes[0], quotes[3], quotes[1]];
 
   return (
     <section className="bg-white py-20 sm:py-28">
