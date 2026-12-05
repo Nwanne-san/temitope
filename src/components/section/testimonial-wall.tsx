@@ -25,12 +25,6 @@ const quotes: Quote[] = [
     org: "Beacon Media Limited",
   },
   {
-    body: "Very detailed in understanding customer requirements, and very creative in execution towards the goals set. A collaborative person to work with.",
-    name: "Olu Kosovo",
-    role: "CEO",
-    org: "Alphagravida",
-  },
-  {
     body: "A visionary in branding and marketing. Transformed our brand identity with campaigns that deliver real, measurable growth.",
     name: "Vivian Efajemue",
     role: "CEO",

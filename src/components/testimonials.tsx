@@ -60,15 +60,6 @@ const testimonials: Testimonial[] = [
     organization: "Beacon Media Limited",
     initials: "EI",
   },
-  {
-    id: "alphagravida",
-    quote:
-      "Temitope's unique skills and cognate expertise in Branding and marketing is very exceptional and clearly shine through all our works. She is very detailed in understanding customer's requirements and very creative in the execution towards achieving set goals. Really collaborative person to work with.",
-    author: "Olu Kosovo",
-    title: "CEO",
-    organization: "Alphagravida",
-    initials: "OK",
-  },
 ];
 
 export default function Testimonials() {
