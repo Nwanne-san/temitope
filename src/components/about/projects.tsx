@@ -1,147 +1,128 @@
 "use client";
 import { motion } from "framer-motion";
 
+type Project = {
+  title: string;
+  role: string;
+  organization: string;
+  year: string;
+  location: string;
+};
+
+const projects: Project[] = [
+  {
+    title: "Instructor",
+    role: "Teaching Branding & Marketing at one of Abuja's most influential brand communications and advertising academies.",
+    organization: "O2 Academy",
+    year: "2025",
+    location: "Abuja, Nigeria",
+  },
+  {
+    title: "Branding & Communications Strategist",
+    role: "Created and executed the branding and communications strategy for PerformX Summit — the Akin Akinpelu Conference, themed “Building Bold, Executing Smart, Performing Smart.”",
+    organization: "PerformX Summit",
+    year: "2025",
+    location: "Lagos, Nigeria",
+  },
+  {
+    title: "Branding & Communications Strategist",
+    role: "Created and implemented the branding and communications strategy for the Upgrade Marketing Conference 2025, themed “Marketing is not a Department.”",
+    organization: "Yantic Business Academy",
+    year: "2025",
+    location: "Lagos, Nigeria",
+  },
+  {
+    title: "Community Director",
+    role: "Mentoring around 700 young people across three universities — Babcock University, University of Ibadan and Obafemi Awolowo University, Ife — in leadership, faith and entrepreneurship.",
+    organization: "Dream Center Trybe",
+    year: "2025",
+    location: "Nigeria",
+  },
+  {
+    title: "Branding & Communications Strategist",
+    role: "Created and executed the branding and communications strategy for the 24th edition of the NECCI PR Roundtable, themed “Women in Technology: Breaking Barriers.”",
+    organization: "NECCI PR Roundtable",
+    year: "2024",
+    location: "Lagos, Nigeria",
+  },
+  {
+    title: "Training Facilitator",
+    role: "Trained over 2,000 people in 22 states across Nigeria in six weeks on digital marketing and advertising.",
+    organization: "American Spaces Nigeria",
+    year: "2023",
+    location: "Nigeria",
+  },
+];
+
 function RecentProjects() {
-  const projects = [
-    {
-      title: "Instructor",
-      role: "Teaching Branding & Marketing in Abuja's most influential Brand communications & Advertising academy.",
-      organization: "02 Academy",
-      year: "2025",
-      location: "Abuja, Nigeria",
-      className: "sm:border-b border-black",
-    },
-    {
-      title: "Branding & Communications Strategist",
-      role: "Created and executed creative branding and communications strategy for the PerformX Nexus and Summit for the Akin Akinpelu Conference with the Theme: Building Bold, Executing Smart, Performing Smart.",
-      organization: "PerformX Nexus",
-      year: "2025",
-      location: "Lagos, Nigeria",
-      className: "sm:border-b border-black",
-    },
-    {
-      title: "Branding & Communications Strategist",
-      role: `Created and implemented the creative branding and communications strategy for the Upgrade Marketing Conference 2025, themed "Marketing is not a Department."`,
-      organization: "Yantic Business Academy",
-      year: "2025",
-      location: "lagos, nigeria",
-      className: "sm:border-b border-black",
-    },
-    {
-      title: "Community Director",
-      role: `Mentoring about 700 young people across 3 universities [Babcock 
-            University, University of Ibadan and Obafemi Awolowo University, Ife] in Nigeria  on Leadership, Faith, 
-            entrepreneurship.  `,
-      organization: "Dream Center Trybe",
-      year: "2025",
-      location: "nigeria",
-      className: "sm:border-b border-black",
-    },
-    {
-      title: "Branding & Communications Strategist",
-      role: `Created and executed creative branding and communications strategy for the 24th edition of the
-       NECCI PR ROUNDTABLE with the Theme: Women In Technology; Breaking Barriers. `,
-      organization: "Necci PR Roundtable",
-      year: "2024",
-      location: "lagos, nigeria",
-      className: "sm:border-b border-black",
-    },
-    {
-      title: "Training Facilitator",
-      role: `Trained over 2,000 people in 22 states across Nigeria in 6 weeks on 
-            Digital Marketing and advertising.    `,
-      organization: "American Spaces Nigeria",
-      year: "2023",
-      location: "nigeria",
-      className: "sm:border-b border-black",
-    },
-  ];
-
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 0.3,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 50 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
-    },
-  };
-
   return (
     <section
       id="projects"
-      className="mx-auto container px-4 lg:px-10 py-12 md:py-20 flex flex-col sm:flex-row gap-10 items-start justify-center scroll-mt-24"
+      className="container mx-auto px-4 lg:px-10 py-20 md:py-24 scroll-mt-24"
     >
-      <motion.div
-        className="flex flex-col justify-between gap-8 items-center sm:items-start py-6 container sm:w-1/3"
-        initial={{ opacity: 0, x: -50 }}
-        whileInView={{ opacity: 1, x: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.8, ease: "easeOut" }}
-      >
-        <h2 className="font-serif text-3xl text-center sm:text-start md:text-4xl break-words">
-          Some Of My Projects
-        </h2>
-      </motion.div>
-      <motion.div
-        className="flex flex-col container sm:w-2/3"
-        variants={containerVariants}
-        initial="hidden"
-        whileInView="visible"
-        viewport={{ once: true }}
-      >
-        {projects.map((achievement, index) => (
-          <motion.div
-            key={index}
-            className={`${achievement.className} flex flex-col sm:flex-row gap-8 items-center sm:items-start pb-5 sm:pb-0 sm:p-6 border-b border-secondary/15 hover:bg-gray-50 transition-all duration-300`}
-            variants={itemVariants}
-            whileHover={{ scale: 1.02, transition: { duration: 0.2 } }}
-          >
-            <motion.span
-              className="flex-shrink-0 w-10 h-12 flex items-center justify-center bg-primary text-white rounded font-sans"
-              whileHover={{ scale: 1.1 }}
-              transition={{ duration: 0.2 }}
+      <div className="grid lg:grid-cols-[1fr_2fr] gap-10 lg:gap-16 items-start">
+        <motion.div
+          className="lg:sticky lg:top-24 self-start"
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.5 }}
+        >
+          <p className="text-[11px] font-medium tracking-[0.28em] uppercase text-primary font-sans mb-4">
+            Selected work
+          </p>
+          <h2 className="font-serif font-semibold text-secondary text-3xl md:text-4xl lg:text-5xl leading-[1.1] tracking-tight">
+            Some of my projects.
+          </h2>
+          <p className="mt-6 font-sans text-sm text-secondary-2 leading-relaxed max-w-sm">
+            Brand strategy, communications and training across public, private and
+            academic rooms &mdash; from Abuja to across Africa.
+          </p>
+        </motion.div>
+
+        <motion.ol
+          className="flex flex-col divide-y divide-secondary/15 border-t border-secondary/15"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-10%" }}
+          variants={{
+            hidden: {},
+            visible: { transition: { staggerChildren: 0.06 } },
+          }}
+        >
+          {projects.map((p, index) => (
+            <motion.li
+              key={`${p.organization}-${index}`}
+              className="group grid grid-cols-[auto_1fr] sm:grid-cols-[auto_1fr_auto] gap-x-5 sm:gap-x-8 gap-y-3 py-7 sm:py-8"
+              variants={{
+                hidden: { opacity: 0, y: 12 },
+                visible: { opacity: 1, y: 0, transition: { duration: 0.4 } },
+              }}
             >
-              {index + 1}
-            </motion.span>
-            <div className="flex flex-col sm:flex-row gap-5 sm:gap-10 items-center sm:items-start text-center sm:text-start w-full">
-              <div className="w-full sm:max-w-[320px] xl:max-w-[340px] max-sm:pb-4 max-sm:border-b border-secondary">
-                <h3 className="font-serif font-semibold text-secondary text-xl mb-2 break-words">
-                  {achievement.title}
+              <span className="font-serif text-primary text-lg leading-none pt-1 tabular-nums">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+
+              <div className="min-w-0">
+                <h3 className="font-serif font-semibold text-secondary text-lg sm:text-xl leading-snug mb-1">
+                  {p.title}
                 </h3>
-                <p className="text-secondary-2 mb-2 text-sm font-semibold font-sans break-words">
-                  {achievement.organization}
+                <p className="font-sans text-secondary text-sm font-medium mb-2">
+                  {p.organization}
                 </p>
-                <p className="text-secondary-2 mb-2 text-sm font-normal font-sans break-words">
-                  {achievement.role}
+                <p className="font-sans text-secondary-2 text-sm sm:text-[15px] leading-relaxed max-w-2xl">
+                  {p.role}
                 </p>
               </div>
 
-              <div className="flex flex-col gap-3 sm:border-l-[1.5px] pb-5 max-sm:border-b sm:pl-8 border-secondary-2">
-                <span className="uppercase tracking-wider font-sans">
-                  {achievement.location}
-                </span>
-                <span className="text-gray-500 font-sans">
-                  {achievement.year}
-                </span>
+              <div className="col-span-2 sm:col-span-1 flex sm:flex-col items-start sm:items-end gap-x-6 gap-y-1 sm:text-right text-[11px] uppercase tracking-[0.18em] font-sans text-secondary-2 pt-1">
+                <span>{p.location}</span>
+                <span className="text-secondary">{p.year}</span>
               </div>
-            </div>
-          </motion.div>
-        ))}
-      </motion.div>
+            </motion.li>
+          ))}
+        </motion.ol>
+      </div>
     </section>
   );
 }

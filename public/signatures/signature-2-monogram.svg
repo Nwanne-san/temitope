@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-label="TRJ monogram">
+  <title>TRJ — interlocking monogram</title>
+  <g stroke="#F06" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter" fill="none">
+    <!-- Outer ring -->
+    <circle cx="80" cy="80" r="66" stroke-width="1" opacity="0.35" />
+    <!-- T: horizontal bar + vertical stem (sits centre) -->
+    <path d="M38 48 L 122 48" stroke-width="2.6" />
+    <path d="M80 48 L 80 118" stroke-width="2.6" />
+    <!-- R: curved bowl on upper-right, leg descending bottom-right -->
+    <path d="M80 48 C 108 48, 118 62, 108 76 C 100 86, 90 86, 80 86" stroke-width="2.6" />
+    <path d="M94 86 L 114 118" stroke-width="2.6" />
+    <!-- J: descender left side, hooking under T stem -->
+    <path d="M60 48 L 60 108 C 60 120, 48 124, 40 114" stroke-width="2.6" />
+    <!-- Serif caps on T horizontal -->
+    <path d="M38 44 L 38 52" />
+    <path d="M122 44 L 122 52" />
+  </g>
+</svg>

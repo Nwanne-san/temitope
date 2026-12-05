@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" fill="none" role="img" aria-label="Temitope signature">
+  <title>Temitope — script signature</title>
+  <g stroke="#F06" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Flourished capital T with descending loop -->
+    <path d="M24 68 C 18 40, 42 18, 70 24 C 94 30, 82 58, 60 70 C 48 76, 42 88, 52 96" />
+    <!-- Crossbar of T, extends into first e -->
+    <path d="M30 32 C 60 24, 92 26, 118 30" />
+    <!-- lowercase 'e' -->
+    <path d="M110 60 C 96 48, 112 42, 124 50 C 132 56, 124 70, 112 70 C 102 70, 108 58, 118 56" />
+    <!-- 'm' two humps -->
+    <path d="M132 70 C 132 56, 140 48, 148 56 C 148 70, 148 70, 148 70 C 148 56, 158 48, 166 56 C 166 70, 166 70, 166 70" />
+    <!-- 'i' stem -->
+    <path d="M176 56 C 178 62, 178 68, 178 72" />
+    <!-- 'i' dot -->
+    <circle cx="178" cy="46" r="1.8" fill="#F06" stroke="none" />
+    <!-- 't' with ascender and crossbar -->
+    <path d="M190 40 C 192 52, 192 64, 194 72 C 196 78, 202 76, 206 72" />
+    <path d="M184 56 L 202 54" />
+    <!-- 'o' -->
+    <path d="M220 64 C 212 54, 228 48, 236 56 C 242 64, 232 74, 222 72 C 216 70, 218 64, 220 64 Z" />
+    <!-- 'p' with descender -->
+    <path d="M250 56 C 250 72, 250 88, 250 100 M 250 60 C 258 50, 274 54, 274 64 C 274 74, 258 76, 250 70" />
+    <!-- 'e' -->
+    <path d="M286 62 C 280 56, 294 50, 300 58 C 304 64, 296 72, 288 70 C 282 68, 286 62, 294 62" />
+    <!-- Underscore flourish -->
+    <path d="M60 104 C 140 108, 260 108, 360 102 C 380 100, 400 96, 408 92" />
+  </g>
+</svg>

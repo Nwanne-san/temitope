@@ -107,7 +107,7 @@ export default function Navbar({ variant = "default" }: NavbarProps) {
   return (
     <div
       className={cn(
-        overMedia ? "bg-transparent absolute inset-x-0 top-0 z-30" : "bg-gray-200"
+        overMedia ? "bg-transparent absolute inset-x-0 top-0 z-30" : "bg-white"
       )}
     >
       <motion.nav
@@ -182,7 +182,7 @@ export default function Navbar({ variant = "default" }: NavbarProps) {
                     : "bg-primary text-white hover:bg-white hover:text-primary border border-primary"
                 )}
               >
-                Contact
+                Book Temitope
               </Button>
             </motion.div>
           </Link>
@@ -308,7 +308,7 @@ export default function Navbar({ variant = "default" }: NavbarProps) {
                         : "text-secondary hover:text-primary"
                     }`}
                   >
-                    Contact
+                    Book Temitope
                     {isActivePath("/contact") && (
                       <span className="absolute -bottom-1 left-2 w-8 h-0.5 bg-primary rounded-full"></span>
                     )}
